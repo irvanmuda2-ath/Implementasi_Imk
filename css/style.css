@@ -1,0 +1,159 @@
+body{
+    background:#f7c8d0;
+}
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#a96d7c;
+    position:fixed;
+    padding:20px;
+    color:white;
+}
+
+.main{
+    margin-left:270px;
+    padding:20px;
+}
+
+.logo{
+    width:90px;
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.receipt-box,
+.detail-box,
+.payment-box,
+.profile-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+body{
+    background:#f7c8d0;
+}
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#a96d7c;
+    position:fixed;
+    padding:20px;
+    color:white;
+}
+
+.main{
+    margin-left:270px;
+    padding:20px;
+}
+
+.logo{
+    width:90px;
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.receipt-box,
+.detail-box,
+.payment-box,
+.profile-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+body{
+    background:#f8d1d8;
+    font-family:'Poppins',sans-serif;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    background:linear-gradient(
+    180deg,
+    #b76e79,
+    #d88c9a
+    );
+    padding:25px;
+    color:white;
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+}
+
+.menu-link{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:white;
+    padding:12px;
+    border-radius:12px;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.menu-link:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+.logout-btn{
+    background:#dc3545;
+}
+
+.main{
+    margin-left:280px;
+    padding:25px;
+}
+
+.card{
+    border:none;
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    height:230px;
+    object-fit:cover;
+}
+
+.btn-pink{
+    background:#d63384;
+    color:white;
+    border:none;
+    border-radius:12px;
+}
